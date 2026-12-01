@@ -25,7 +25,7 @@ function Hero() {
             </h1>
 
             <p className="hero-desc my-4 fade-in-3">
-              I'm a 3rd-year CSE student from Jalgaon, Maharashtra who loves building
+              I'm a Final-year CSE student from Jalgaon, Maharashtra who loves building
               real-world web apps. Currently sharpening my DSA skills and looking for
               opportunities to grow.
             </p>
